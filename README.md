@@ -1,89 +1,34 @@
-# 🎓 Smart Student Management System
+# Smart Student Management System
 
 **Developed by Mashal Khan**
 
-A Python-based Student Management System designed to manage university student records, subjects, attendance, academic results and reports.
+A Python + Streamlit + SQLite application for managing students, subjects, attendance, results and reports.
 
-## 🚀 Features
+## Features
+- Student registration, search, update and delete
+- Subject management
+- Daily attendance recording and editing
+- Marks entry and grade calculation
+- Dashboard statistics and attendance chart
+- CSV and multi-sheet Excel exports
+- Local SQLite database created automatically
 
-- Student Registration
-- View and Search Students
-- Update Student Records
-- Delete Student Records
-- Subject Management
-- Attendance Management
-- Results and Marks Management
-- Dashboard Statistics
-- SQLite Database
-- Excel and CSV Reports
-- Black and White Dashboard Design
+## Requirements
+- Python 3.10 or newer
+- Packages in `requirements.txt`
 
-## 🛠️ Technologies Used
+## Run on Windows
 
-- Python
-- SQLite
-- Streamlit
-- Pandas
-- NumPy
-- Matplotlib
-- OpenPyXL
-
-## 📁 Project Structure
-
-```text
-Smart_Student_Management/
-│
-├── main.py
-├── database.py
-├── student_management.db
-├── requirements.txt
-└── README.md
-```
-
-## ⚙️ Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/YOUR_USERNAME/smart-student-management-system.git
-```
-
-Open the project:
-
-```bash
-cd smart-student-management-system
-```
-
-Create virtual environment:
-
-```bash
+```cmd
 python -m venv .venv
-```
-
-Activate:
-
-```bash
 .venv\Scripts\activate
+python -m pip install -r requirements.txt
+python -m streamlit run main.py
 ```
 
-Install libraries:
+The database `student_management.db` is created automatically in the project folder.
 
-```bash
-pip install -r requirements.txt
-```
-
-## ▶️ Run Application
-
-```bash
-streamlit run main.py
-```
-
-## 👨‍💻 Developer
-
-**Mashal Khan**
-
-Artificial Intelligence Student | Python Developer | Future AI Engineer
-
-## 📄 License
-
-This project is created for educational and learning purposes.
+## Notes
+- This is a local learning project. It does not yet include secure admin authentication or deployment.
+- GPA scales differ between universities. Configure the official university grade-point scale before relying on GPA calculations.
+- Back up `student_management.db` regularly.
